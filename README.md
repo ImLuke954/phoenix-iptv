@@ -55,6 +55,7 @@ Access your playlists here: [https://imluke954.github.io/phoenix-iptv/](https://
 | Acf | [`https://imluke954.github.io/phoenix-iptv/languages/acf.m3u`](https://imluke954.github.io/phoenix-iptv/languages/acf.m3u) |
 | Ach | [`https://imluke954.github.io/phoenix-iptv/languages/ach.m3u`](https://imluke954.github.io/phoenix-iptv/languages/ach.m3u) |
 | Adh | [`https://imluke954.github.io/phoenix-iptv/languages/adh.m3u`](https://imluke954.github.io/phoenix-iptv/languages/adh.m3u) |
+| Afg | [`https://imluke954.github.io/phoenix-iptv/languages/afg.m3u`](https://imluke954.github.io/phoenix-iptv/languages/afg.m3u) |
 | Afr | [`https://imluke954.github.io/phoenix-iptv/languages/afr.m3u`](https://imluke954.github.io/phoenix-iptv/languages/afr.m3u) |
 | Aho | [`https://imluke954.github.io/phoenix-iptv/languages/aho.m3u`](https://imluke954.github.io/phoenix-iptv/languages/aho.m3u) |
 | Aii | [`https://imluke954.github.io/phoenix-iptv/languages/aii.m3u`](https://imluke954.github.io/phoenix-iptv/languages/aii.m3u) |
