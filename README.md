@@ -157,6 +157,7 @@ Access your playlists here: [https://imluke954.github.io/phoenix-iptv/](https://
 | Lah | [`https://imluke954.github.io/phoenix-iptv/languages/lah.m3u`](https://imluke954.github.io/phoenix-iptv/languages/lah.m3u) |
 | Laj | [`https://imluke954.github.io/phoenix-iptv/languages/laj.m3u`](https://imluke954.github.io/phoenix-iptv/languages/laj.m3u) |
 | Lao | [`https://imluke954.github.io/phoenix-iptv/languages/lao.m3u`](https://imluke954.github.io/phoenix-iptv/languages/lao.m3u) |
+| Lat | [`https://imluke954.github.io/phoenix-iptv/languages/lat.m3u`](https://imluke954.github.io/phoenix-iptv/languages/lat.m3u) |
 | Lav | [`https://imluke954.github.io/phoenix-iptv/languages/lav.m3u`](https://imluke954.github.io/phoenix-iptv/languages/lav.m3u) |
 | Lee | [`https://imluke954.github.io/phoenix-iptv/languages/lee.m3u`](https://imluke954.github.io/phoenix-iptv/languages/lee.m3u) |
 | Lin | [`https://imluke954.github.io/phoenix-iptv/languages/lin.m3u`](https://imluke954.github.io/phoenix-iptv/languages/lin.m3u) |
@@ -186,6 +187,7 @@ Access your playlists here: [https://imluke954.github.io/phoenix-iptv/](https://
 | Nep | [`https://imluke954.github.io/phoenix-iptv/languages/nep.m3u`](https://imluke954.github.io/phoenix-iptv/languages/nep.m3u) |
 | Nld | [`https://imluke954.github.io/phoenix-iptv/languages/nld.m3u`](https://imluke954.github.io/phoenix-iptv/languages/nld.m3u) |
 | Nor | [`https://imluke954.github.io/phoenix-iptv/languages/nor.m3u`](https://imluke954.github.io/phoenix-iptv/languages/nor.m3u) |
+| Nya | [`https://imluke954.github.io/phoenix-iptv/languages/nya.m3u`](https://imluke954.github.io/phoenix-iptv/languages/nya.m3u) |
 | Nyn | [`https://imluke954.github.io/phoenix-iptv/languages/nyn.m3u`](https://imluke954.github.io/phoenix-iptv/languages/nyn.m3u) |
 | Nyo | [`https://imluke954.github.io/phoenix-iptv/languages/nyo.m3u`](https://imluke954.github.io/phoenix-iptv/languages/nyo.m3u) |
 | Ori | [`https://imluke954.github.io/phoenix-iptv/languages/ori.m3u`](https://imluke954.github.io/phoenix-iptv/languages/ori.m3u) |
