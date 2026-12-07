@@ -210,6 +210,7 @@ Access your playlists here: [https://imluke954.github.io/phoenix-iptv/](https://
 | Sat | [`https://imluke954.github.io/phoenix-iptv/languages/sat.m3u`](https://imluke954.github.io/phoenix-iptv/languages/sat.m3u) |
 | Sbd | [`https://imluke954.github.io/phoenix-iptv/languages/sbd.m3u`](https://imluke954.github.io/phoenix-iptv/languages/sbd.m3u) |
 | Scn | [`https://imluke954.github.io/phoenix-iptv/languages/scn.m3u`](https://imluke954.github.io/phoenix-iptv/languages/scn.m3u) |
+| Ser | [`https://imluke954.github.io/phoenix-iptv/languages/ser.m3u`](https://imluke954.github.io/phoenix-iptv/languages/ser.m3u) |
 | Sfs | [`https://imluke954.github.io/phoenix-iptv/languages/sfs.m3u`](https://imluke954.github.io/phoenix-iptv/languages/sfs.m3u) |
 | Shi | [`https://imluke954.github.io/phoenix-iptv/languages/shi.m3u`](https://imluke954.github.io/phoenix-iptv/languages/shi.m3u) |
 | Shy | [`https://imluke954.github.io/phoenix-iptv/languages/shy.m3u`](https://imluke954.github.io/phoenix-iptv/languages/shy.m3u) |
@@ -229,7 +230,6 @@ Access your playlists here: [https://imluke954.github.io/phoenix-iptv/](https://
 | Swa | [`https://imluke954.github.io/phoenix-iptv/languages/swa.m3u`](https://imluke954.github.io/phoenix-iptv/languages/swa.m3u) |
 | Swe | [`https://imluke954.github.io/phoenix-iptv/languages/swe.m3u`](https://imluke954.github.io/phoenix-iptv/languages/swe.m3u) |
 | Sym | [`https://imluke954.github.io/phoenix-iptv/languages/sym.m3u`](https://imluke954.github.io/phoenix-iptv/languages/sym.m3u) |
-| Tah | [`https://imluke954.github.io/phoenix-iptv/languages/tah.m3u`](https://imluke954.github.io/phoenix-iptv/languages/tah.m3u) |
 | Tam | [`https://imluke954.github.io/phoenix-iptv/languages/tam.m3u`](https://imluke954.github.io/phoenix-iptv/languages/tam.m3u) |
 | Taq | [`https://imluke954.github.io/phoenix-iptv/languages/taq.m3u`](https://imluke954.github.io/phoenix-iptv/languages/taq.m3u) |
 | Tat | [`https://imluke954.github.io/phoenix-iptv/languages/tat.m3u`](https://imluke954.github.io/phoenix-iptv/languages/tat.m3u) |
