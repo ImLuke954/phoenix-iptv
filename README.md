@@ -192,6 +192,7 @@ Access your playlists here: [https://imluke954.github.io/phoenix-iptv/](https://
 | Pam | [`https://imluke954.github.io/phoenix-iptv/languages/pam.m3u`](https://imluke954.github.io/phoenix-iptv/languages/pam.m3u) |
 | Pan | [`https://imluke954.github.io/phoenix-iptv/languages/pan.m3u`](https://imluke954.github.io/phoenix-iptv/languages/pan.m3u) |
 | Pap | [`https://imluke954.github.io/phoenix-iptv/languages/pap.m3u`](https://imluke954.github.io/phoenix-iptv/languages/pap.m3u) |
+| Pga | [`https://imluke954.github.io/phoenix-iptv/languages/pga.m3u`](https://imluke954.github.io/phoenix-iptv/languages/pga.m3u) |
 | Pol | [`https://imluke954.github.io/phoenix-iptv/languages/pol.m3u`](https://imluke954.github.io/phoenix-iptv/languages/pol.m3u) |
 | Por | [`https://imluke954.github.io/phoenix-iptv/languages/por.m3u`](https://imluke954.github.io/phoenix-iptv/languages/por.m3u) |
 | Prd | [`https://imluke954.github.io/phoenix-iptv/languages/prd.m3u`](https://imluke954.github.io/phoenix-iptv/languages/prd.m3u) |
